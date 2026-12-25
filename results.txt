@@ -1,0 +1,10 @@
+Backend: Qiskit StatevectorSampler
+Scenario               Sifted  QBER    Decision
+Ideal, no Eve          966       0.0%  ACCEPT
+2% noise, no Eve       966       2.5%  ACCEPT
+Eve intercepts 25%     966       7.9%  ACCEPT
+Eve intercepts 50%     966      16.2%  ABORT
+Eve intercepts 100%    966      25.3%  ABORT
+
+Encrypted: 76211f28197677300d69
+Decrypted: HELLO 1M1B
